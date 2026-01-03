@@ -6,6 +6,7 @@ function Skills() {
         frameworks: ['React', 'Node.js'],
         tools: ['Git', 'vite','jupyter'],
     };
+    
     return (
         <section className={styles.section}>
             <h2 className={styles.title}>My Skills</h2>
