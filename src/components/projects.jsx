@@ -12,7 +12,7 @@ function Projects() {
       title: "website",
       description: "simple website using html css and javascript",
       tech: "HTML, CSS, JavaScript",
-      github: "<github_url>"
+      github: "https://github.com/mohamedarafa-pixel/portfolio-website"
     }
   ];
     return (
